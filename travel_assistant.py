@@ -169,3 +169,6 @@ if st.button("Plan Trip", type="primary"):
 
         st.success("So You Trip plane is Ready...")
         st.write(interaction.output_text)
+
+
+
