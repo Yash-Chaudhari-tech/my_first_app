@@ -11,7 +11,7 @@ import streamlit as st
 
 st.set_page_config(
     page_title="" \
-    "Travel Plaaner by SSC",
+    "Travel Planner by SSC",
     page_icon="🚀",  # Optional: emoji or path to a favicon image
 )
 
