@@ -1,4 +1,4 @@
-steamlit
+streamlit
 google-genai
 python-dotenv
 
