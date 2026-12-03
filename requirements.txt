@@ -1,0 +1,4 @@
+steamlit
+google-gemini
+python-dotenv
+
