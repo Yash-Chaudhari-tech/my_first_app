@@ -1,4 +1,4 @@
 steamlit
-google-gemini
+google-genai
 python-dotenv
 
