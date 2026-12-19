@@ -318,15 +318,16 @@ with col_1:
     
     location = st.text_input('Your Current Loaction ', placeholder = "eg. Pune")
 
-    go_with = st.radio("Select the trip plan for ",["Family", "Friends", "Solo"], horizontal = True)
-
+    destination = st.text_input("where do you want to travel ?", placeholder = "eg. Delhi")
+    
 
 with col_2:
-    destination = st.text_input("where do you want to travel ?", placeholder = "eg. Delhi")
     
     date = st.date_input("Date of travel", format="DD.MM.YYYY")
     
     day = st.number_input("Trip Duration (Days) ", min_value= 1, max_value=30)
+    
+    go_with = st.radio("Select the trip plan for ",["Family", "Friends", "Solo"], horizontal = True)
 
 if go_with == "Solo":
     member = 1
