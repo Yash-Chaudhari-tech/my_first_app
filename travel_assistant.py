@@ -309,36 +309,36 @@ st.markdown(
 )
 
 
-st.caption("Your personal Trip Panner Assistant")
+st.caption("✈️ Your personal Trip Planner Assistant")
 
 col_1, col_2 = st.columns(2)
 
 with col_1:
-    name = st.text_input("Enter Your name :: ", placeholder = "eg. Sai")
+    name = st.text_input("👤 Enter Your name : ", placeholder = "eg. Sai")
     
-    location = st.text_input('Your Current Loaction ', placeholder = "eg. Pune")
+    location = st.text_input('📍 Your Current Location ', placeholder = "eg. Pune")
 
-    destination = st.text_input("where do you want to travel ?", placeholder = "eg. Delhi")
+    destination = st.text_input("🗺️ Where do you want to travel ?", placeholder = "eg. Delhi")
     
 
 with col_2:
     
-    date = st.date_input("Date of travel", format="DD.MM.YYYY")
+    date = st.date_input("📆 Date of travel", format="DD.MM.YYYY")
     
-    day = st.number_input("Trip Duration (Days) ", min_value= 1, max_value=30)
+    day = st.number_input("⏳ Trip Duration (Days) ", min_value= 1, max_value=30)
     
-    go_with = st.radio("Select the trip plan for ",["Family", "Friends", "Solo"], horizontal = True)
+    go_with = st.radio("🧳 Select the trip plan for ",["👨‍👩‍👧‍👦 Family", "🧑‍🤝‍🧑 Friends", "🧍 Solo"], horizontal = True)
 
 if go_with == "Solo":
     member = 1
 else:
-    member = st.slider("Number of Travelers", 2, 10, 2)
+    member = st.slider("👥 Number of Travelers", 2, 10, 2)
 
 col1, col2 = st.columns(2)
 with col1:
-    buguet = st.number_input("Total Buguet for Trip In Rs.", min_value = 100)
+    buguet = st.number_input("💵 Total Budget for Trip In Rs.", min_value = 100)
 with col2:
-    language = st.selectbox("Select Language :", ["English", "Marathi", "Hindi", "Hinglish"], index=None ,placeholder="Choose languge for responce")
+    language = st.selectbox("🌐 Select Language :", ["English", "Marathi", "Hindi", "Hinglish"], index=None ,placeholder="Choose language for responce")
 
 prompt = (f"""You are the Assistant and make Trip palan for {name}, so plan Trip {destination} from {location} for {day} with {go_with}
 and no. person on trip {member} their Total buguet having {buguet}rs, in profetional manar you planed the trip and 
